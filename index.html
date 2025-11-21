@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget App</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Budget Tracker</h1>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <h2>Balance</h2>
+        <p id="balance">R 0.00</p>
+      </div>
+      <div class="card income">
+        <h2>Income</h2>
+        <p id="incomeTotal">R 0.00</p>
+      </div>
+      <div class="card expense">
+        <h2>Expenses</h2>
+        <p id="expenseTotal">R 0.00</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Add Transaction</h2>
+      <form id="transactionForm">
+        <label for="type">Type</label>
+        <select id="type" required>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount" required>
+
+        <label for="category">Category</label>
+        <input type="text" id="category" placeholder="e.g. Food, Rent" required>
+
+        <label for="note">Note</label>
+        <input type="text" id="note" placeholder="Optional note">
+
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="transactions">
+      <h2>Transactions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Category</th>
+            <th>Note</th>
+            <th>Amount</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="transactionTable">
+          <!-- Transactions will appear here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
